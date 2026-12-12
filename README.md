@@ -118,4 +118,4 @@ This project demonstrates practical skills in SQL, Python, exploratory data anal
 
 **Rakesh A**
 
-Aspiring Data Analyst | SQL | Python | Excel | Power BI
+Data Analyst | SQL | Python | Excel | Power BI
